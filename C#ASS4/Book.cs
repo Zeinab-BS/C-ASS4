@@ -9,5 +9,6 @@ namespace C_ASS4
         private string password = "secret";
         internal int copiesInStock = 5;
         public string Title;
+        public Genre genre= Genre.Science;
     }
 }
