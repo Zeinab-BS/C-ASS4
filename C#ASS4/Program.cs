@@ -15,6 +15,19 @@
             //means it can not be accessed outside the class
             #endregion
 
+            #region Question2
+            /*
+             Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?
+              Why?
+             
+            */
+            //Book book = new Book();
+            //Console.WriteLine(book.copiesInStock);
+            // yes it will compile as it is internal field that means 
+            // it can be accessed  as long as you are within the same project.
+            #endregion
+
+
         }
     }
 }
