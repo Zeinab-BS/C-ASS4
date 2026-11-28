@@ -27,6 +27,14 @@
             // it can be accessed  as long as you are within the same project.
             #endregion
 
+            #region Question3
+            //Add a public string Title; field to Book. Set it and print it from Main.
+            //Book book = new Book();
+            //book.Title = "clean code";
+            //Console.WriteLine(book.Title);
+
+            #endregion
+
 
         }
     }
