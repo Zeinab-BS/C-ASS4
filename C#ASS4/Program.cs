@@ -127,18 +127,7 @@
 
             #endregion
 
-            #region Question10
-
-            /*
-             Given string genreText = "Science";, convert it into a Genre value using Enum.
-            Parse() and print the result.
-            */
-           
-
-            #endregion
-
-
-
+ 
 
         }
     }
