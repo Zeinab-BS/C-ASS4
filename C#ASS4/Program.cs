@@ -45,6 +45,23 @@
             //Console.WriteLine(book.genre);
 
             #endregion
+
+
+            #region Question5
+            /*
+             Using the Genre enum above, print the underlying int value of
+             Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.  
+            */
+
+            //Book book = new Book();
+            //int x = (int)Genre.Fiction;
+            //int y = (int)Genre.NonFiction;
+            //int z = (int)Genre.Science;
+            //Console.WriteLine(x);
+            //Console.WriteLine(y);
+            //Console.WriteLine(z);
+
+            #endregion
         }
     }
 }
