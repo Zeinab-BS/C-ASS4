@@ -1,0 +1,12 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace C_ASS4
+{
+    public class Book
+    {
+        private string password = "secret";
+
+    }
+}
